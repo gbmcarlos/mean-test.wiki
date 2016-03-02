@@ -108,7 +108,7 @@ Need to establish all to options for some parameters, such as providers and sort
 ```
 ### Frontend design:
 
-Single page. An upper panel for the “sort”, “features”, “userSalary” and “email_address” parameters. Two more panels at the left, one for the "quick_filters" and one below for the "providers" Product presentation design similar to the original one.
+Single page. Three upper panel for quick filters, parameters (“sort”, “features”, “userSalary” and “email_address”) and providers. Another below for the results.
 
 ### API wrapper design
 
